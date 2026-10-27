@@ -19,7 +19,8 @@
     "citations": "node scripts/generate-citations.cjs",
     "citations:fair": "node scripts/add-episode-citations.mjs",
     "citations:fair:check": "node scripts/add-episode-citations.mjs --dry-run",
-    "publish:atproto": "node scripts/publish-standard-site.mjs"
+    "publish:atproto": "node scripts/publish-standard-site.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "repository": {
     "type": "git",

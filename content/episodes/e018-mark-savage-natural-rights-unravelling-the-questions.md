@@ -101,7 +101,7 @@ Be sure to visit these other great resources on this and other important cultura
 
 
 ## Citation
-Steve Newcomb and Peter d’Errico, "Episode 18: MARK SAVAGE: “NATURAL RIGHTS” -- UNRAVELLING THE QUESTIONS," _Domination Chronicles_ (Podcast), 2026-03-05, <https://dominationchronicles.com/e018-mark-savage-natural-rights-unravelling-the-questions>.
+Steve Newcomb and Peter d’Errico, "Episode 18: MARK SAVAGE: “NATURAL RIGHTS” -- UNRAVELLING THE QUESTIONS," _Domination Chronicles_ (Podcast), 2026-03-05, <https://dominationchronicles.com/episodes/e018-mark-savage-natural-rights-unravelling-the-questions/>.
 
 
 

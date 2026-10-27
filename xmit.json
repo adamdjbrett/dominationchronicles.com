@@ -20,6 +20,21 @@
       "from": "^/episodes/federal-indian-boarding-shool-report/?$",
       "to": "/episodes/e012-federal-indian-boarding-school-report/",
       "permanent": true
+    },
+    {
+      "from": "^/e013-a-domination-chronicles-lexicon/?$",
+      "to": "/episodes/e013-a-domination-chronicles-lexicon/",
+      "permanent": true
+    },
+    {
+      "from": "^/e015-domination-chronicles-stolen-land/?$",
+      "to": "/episodes/e015-domination-chronicles-stolen-land/",
+      "permanent": true
+    },
+    {
+      "from": "^/episodes/e012-federal-indian-boarding-shool-report/?$",
+      "to": "/episodes/e012-federal-indian-boarding-school-report/",
+      "permanent": true
     }
   ]
 }

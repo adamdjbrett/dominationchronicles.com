@@ -86,4 +86,4 @@ ice-no-one-illegal-song-of-year-grammys-2026-1236492156/](https://www.hollywoodr
 
 
 ## Citation
-Steve Newcomb and Peter d’Errico, "Episode 15 : “STOLEN LAND”: THE DANGER AND LIMITATION OF PERFORMATIVE SPEECH," _Domination Chronicles_ (Podcast), 2026-02-19, <https://dominationchronicles.com/e015-domination-chronicles-stolen-land>.
+Steve Newcomb and Peter d’Errico, "Episode 15 : “STOLEN LAND”: THE DANGER AND LIMITATION OF PERFORMATIVE SPEECH," _Domination Chronicles_ (Podcast), 2026-02-19, <https://dominationchronicles.com/episodes/e015-domination-chronicles-stolen-land/>.

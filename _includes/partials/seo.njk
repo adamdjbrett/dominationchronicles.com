@@ -82,7 +82,9 @@
 {% if metadata.license %}
 <link rel="license" href="{{ metadata.license }}" />
 {% endif %}
+{% if not eleventyExcludeFromCollections %}
 <link rel="describedby" type="application/ld+json" profile="https://schema.org/" href="{{ page.url }}metadata.json" />
+{% endif %}
 {% endif %}
 <meta name="language" content="{{ metadata.language }}" />
 <meta name="locale" content="{{ metadata.locale }}" />

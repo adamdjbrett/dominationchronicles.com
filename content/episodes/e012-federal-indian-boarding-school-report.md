@@ -47,4 +47,4 @@ Our conversation includes the ways in which laws and policies of Domination cont
 - “A Conversation with Phillip Deere, Muskogee-Creek.” n.d. Accessed February 5, 2026. YouTube video. https://www.youtube.com/watch?v=_KmB1ZNOwEQ
 
 ## Citation
-Steve Newcomb and Peter d’Errico, "The Federal Indian Boarding School Report: Apology, Assimilation, and Ongoing Domination," _Domination Chronicles_ (Podcast), 2026-01-28, <https://dominationchronicles.com/episodes/e012-federal-indian-boarding-shool-report>.
+Steve Newcomb and Peter d’Errico, "The Federal Indian Boarding School Report: Apology, Assimilation, and Ongoing Domination," _Domination Chronicles_ (Podcast), 2026-01-28, <https://dominationchronicles.com/episodes/e012-federal-indian-boarding-school-report/>.

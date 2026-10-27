@@ -64,4 +64,4 @@ We invite you to listen in and join us in that deeper inquiry.
 
 ## Citation
 
-Steve Newcomb and Peter d’Errico, "Episode 22: Where Are We Now? Why Domination Is the Beginning of the Conversation, Not the End" _Domination Chronicles_(Podcast), 2026-06-08, <https://dominationchronicles.com/e022-where>.
+Steve Newcomb and Peter d’Errico, "Episode 22: Where Are We Now? Why Domination Is the Beginning of the Conversation, Not the End" _Domination Chronicles_(Podcast), 2026-06-08, <https://dominationchronicles.com/episodes/e022-where/>.

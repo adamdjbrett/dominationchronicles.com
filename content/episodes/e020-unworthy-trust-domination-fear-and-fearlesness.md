@@ -89,7 +89,7 @@ The hosts suggest that lawyers are "brainwashed" by law school to use specific, 
 
 ## Citation
 
-Steve Newcomb and Peter d’Errico, "Episode 20 - UNTRUSTWORTHY “TRUST”: DOMINATION, FEAR, AND FEARLESSNESS," _Domination Chronicles_ (Podcast), 2026-04-05, <https://dominationchronicles.com/e020-unworthy-trust-domination-fear-and-fearlesness>.
+Steve Newcomb and Peter d’Errico, "Episode 20 - UNTRUSTWORTHY “TRUST”: DOMINATION, FEAR, AND FEARLESSNESS," _Domination Chronicles_ (Podcast), 2026-04-05, <https://dominationchronicles.com/episodes/e020-unworthy-trust-domination-fear-and-fearlesness/>.
 
 ## Interlinks
 

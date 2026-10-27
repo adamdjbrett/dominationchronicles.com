@@ -55,4 +55,4 @@ The hosts break down the "underlying code" of colonization through these specifi
 
 
 ## Citation
-Steve Newcomb, "Domination Chronicles Episode 13: A Domination Chronicles Lexicon," _Domination Chronicles_ (Podcast), 2026-02-01, <https://dominationchronicles.com/e013-a-domination-chronicles-lexicon>.
+Steve Newcomb, "Domination Chronicles Episode 13: A Domination Chronicles Lexicon," _Domination Chronicles_ (Podcast), 2026-02-01, <https://dominationchronicles.com/episodes/e013-a-domination-chronicles-lexicon/>.

@@ -96,4 +96,4 @@ The participants discuss "Special Words and Tactics" (SWAT)used by the governmen
 
 
 ## Citation
-Steve Newcomb and Peter d’Errico, "Episode 14: RUSSELL DIABO: TRUTH BEFORE RECONCILIATION," _Domination Chronicles_ (Podcast), 2026-02-04, <https://dominationchronicles.com/e014-domination-chronicles-guest-russel-diabo>.
+Steve Newcomb and Peter d’Errico, "Episode 14: RUSSELL DIABO: TRUTH BEFORE RECONCILIATION," _Domination Chronicles_ (Podcast), 2026-02-04, <https://dominationchronicles.com/episodes/e014-domination-chronicles-guest-russel-diabo/>.

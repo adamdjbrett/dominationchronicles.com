@@ -29,7 +29,7 @@ Steve then rethinks the word “dehumanization.” In the Christian European men
 
 
 ## Transcript
-[AI Generated Transcript](public/pdfs/e024-some-restrictions-apply.pdf)
+[AI Generated Transcript](/pdfs/e024-some-restrictions-apply.pdf)
 
 ### Resources
 
@@ -48,4 +48,4 @@ Steve then rethinks the word “dehumanization.” In the Christian European men
 
 ### Citation
 
-Steve Newcomb and Peter d’Errico, “EP24: Some Restrictions Apply: The Universal Declaration of Human Rights and the Domination System,” _Domination Chronicles_ (Podcast), 2026, <https://dominationchronicles.com/e024-some-restrictrictions-apply/>.
+Steve Newcomb and Peter d’Errico, “EP24: Some Restrictions Apply: The Universal Declaration of Human Rights and the Domination System,” _Domination Chronicles_ (Podcast), 2026, <https://dominationchronicles.com/episodes/e024-some-restrictrictions-apply/>.

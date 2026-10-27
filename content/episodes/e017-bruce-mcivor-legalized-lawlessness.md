@@ -69,4 +69,4 @@ The participants discuss the "Doctrine of Discovery" as a corrupt foundation for
 
 
 ## Citation
-Steve Newcomb and Peter d’Errico, "Episode 17: BRUCE McIVOR: LEGALIZED LAWLESSNESS," _Domination Chronicles_ (Podcast), 2026-02-28, <https://dominationchronicles.com/e017-bruce-mcivor-legalized-lawlessness>.
+Steve Newcomb and Peter d’Errico, "Episode 17: BRUCE McIVOR: LEGALIZED LAWLESSNESS," _Domination Chronicles_ (Podcast), 2026-02-28, <https://dominationchronicles.com/episodes/e017-bruce-mcivor-legalized-lawlessness/>.

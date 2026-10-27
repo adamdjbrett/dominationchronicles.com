@@ -91,7 +91,7 @@ Join us for a thoughtful and thought-provoking episode of Domination Chronicles.
  - Afraid of Bear – American Horse Tiospaye -- [https://www.tiospaye1847.org/](https://www.tiospaye1847.org/)
 
 ## Citation
-Steve Newcomb and Peter d’Errico, "Episode 19: LORETTA AFRAID OF BEAR-COOK: “LIVING IN OGLALA LAKOTA COMMUNITY”," _Domination Chronicles_ (Podcast), 2026-03-15, <https://dominationchronicles.com/e019-loretta-afraid-of-bear-cook-living-in-oglala-lakota-community>.
+Steve Newcomb and Peter d’Errico, "Episode 19: LORETTA AFRAID OF BEAR-COOK: “LIVING IN OGLALA LAKOTA COMMUNITY”," _Domination Chronicles_ (Podcast), 2026-03-15, <https://dominationchronicles.com/episodes/e019-loretta-afraid-of-bear-cook-living-in-oglala-lakota-community/>.
 
 ## Interlinks
 
@@ -104,7 +104,7 @@ Be sure to visit these other great resources on this and other important cultura
 
 
 ## Citation
-Steve Newcomb and Peter d’Errico, "Episode 19: LORETTA AFRAID OF BEAR-COOK: “LIVING IN OGLALA LAKOTA COMMUNITY”," _Domination Chronicles_ (Podcast), 2026-04-07, <https://dominationchronicles.com/e019-loretta-afraid-of-bear-cook-living-in-oglala-lakota-community>.
+Steve Newcomb and Peter d’Errico, "Episode 19: LORETTA AFRAID OF BEAR-COOK: “LIVING IN OGLALA LAKOTA COMMUNITY”," _Domination Chronicles_ (Podcast), 2026-04-07, <https://dominationchronicles.com/episodes/e019-loretta-afraid-of-bear-cook-living-in-oglala-lakota-community/>.
 
 
 

@@ -75,6 +75,11 @@ jobs:
           fi
           ls -1 _site | head -n 20
 
+      - name: Find pages changed since last deploy (IndexNow)
+        id: indexnow
+        continue-on-error: true
+        run: npm run indexnow -- prepare
+
       - name: Deploy to XMIT (CLI)
         env:
           XMIT_KEY: ${{ secrets.XMIT_KEY }}
@@ -94,6 +99,11 @@ jobs:
           fi
           echo "Deploying _site to $XMIT_SITE via XMIT CLI";
           npx @xmit.co/xmit "$XMIT_SITE" _site || { echo 'XMIT deploy failed' >&2; exit 1; }
+
+      - name: Notify IndexNow
+        if: steps.indexnow.outcome == 'success'
+        continue-on-error: true
+        run: npm run indexnow -- submit
 
       - name: Publish Standard.site records to ATProto
         env:

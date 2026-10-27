@@ -43,7 +43,7 @@ Peter and Steve close by asking how words frame reality. They examine terms such
 - Christian empire
 
 ## Transcript
-[AI Generated Transcript](public/pdfs/e023-bishops-papal-bulls-and-domination.pdf)
+[AI Generated Transcript](/pdfs/e023-bishops-papal-bulls-and-domination.pdf)
 
 ### Resources
 
@@ -61,5 +61,5 @@ Peter and Steve close by asking how words frame reality. They examine terms such
 
 ### Citation
 
-Steve Newcomb and Peter d’Errico, “Episode 23: Bishops, Papal Bulls, and the Problem of Domination,” _Domination Chronicles_ (Podcast), 2026, <https://dominationchronicles.com/e023-bishops-papal-bulls-and-domination/>.
+Steve Newcomb and Peter d’Errico, “Episode 23: Bishops, Papal Bulls, and the Problem of Domination,” _Domination Chronicles_ (Podcast), 2026, <https://dominationchronicles.com/episodes/e023-bishops-papal-bulls-and-domination/>.
 

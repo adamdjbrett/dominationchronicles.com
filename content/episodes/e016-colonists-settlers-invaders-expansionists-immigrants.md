@@ -109,4 +109,4 @@ Important Terms
 
 
 ## Citation
-Steve Newcomb and Peter d’Errico, "Episode 16: “COLONISTS, SETTLERS, INVADERS, EXPANSIONISTS, IMMIGRANTS," _Domination Chronicles_ (Podcast), 2026-02-19, <https://dominationchronicles.com/e016-colonists-settlers-invaders-expansionists-immigrants>.
+Steve Newcomb and Peter d’Errico, "Episode 16: “COLONISTS, SETTLERS, INVADERS, EXPANSIONISTS, IMMIGRANTS," _Domination Chronicles_ (Podcast), 2026-02-19, <https://dominationchronicles.com/episodes/e016-colonists-settlers-invaders-expansionists-immigrants/>.
