@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { AtpAgent } from "@atproto/api";
+import { PasswordSession } from "@atproto/lex-password-session";
 import { getEnrichedEpisodes, getSiteMetadata } from "./lib/episode-metadata.mjs";
 
 const PUBLICATION_RKEY = "dominationchronicles";
@@ -52,20 +52,18 @@ function episodeRecord(episode, siteAtUri, contributorDid) {
 	return record;
 }
 
-async function putRecord(agent, repo, collection, rkey, record, dryRun) {
-	if (dryRun) {
-		console.log(`[dry-run] put ${collection}/${rkey}`);
-		return { uri: `at://${repo}/${collection}/${rkey}` };
-	}
-	const response = await agent.com.atproto.repo.putRecord({
-		repo,
-		collection,
-		rkey,
-		record,
-		validate: false,
+async function putRecord(session, collection, rkey, record) {
+	const response = await session.fetchHandler("/xrpc/com.atproto.repo.putRecord", {
+		method: "POST",
+		headers: { "Content-Type": "application/json" },
+		body: JSON.stringify({ repo: session.did, collection, rkey, record, validate: false }),
 	});
-	console.log(`Published ${response.data.uri}`);
-	return response.data;
+	if (!response.ok) {
+		const error = await response.json().catch(() => null);
+		throw new Error(`Failed to publish ${collection}/${rkey} (HTTP ${response.status}): ${error?.message || response.statusText}`);
+	}
+	const { uri } = await response.json();
+	console.log(`Published ${uri}`);
 }
 
 async function main() {
@@ -98,12 +96,10 @@ async function main() {
 		console.log(`[dry-run] publication ${siteAtUri}`);
 		console.log(`[dry-run] ${episodes.length} published episode document record(s)`);
 	} else {
-		const agent = new AtpAgent({ service });
-		await agent.login({ identifier: handle, password });
-		const repo = agent.session?.did || did;
-		await putRecord(agent, repo, PUBLICATION_COLLECTION, PUBLICATION_RKEY, publicationRecord, false);
+		const session = await PasswordSession.login({ service, identifier: handle, password });
+		await putRecord(session, PUBLICATION_COLLECTION, PUBLICATION_RKEY, publicationRecord);
 		for (const episode of episodes) {
-			await putRecord(agent, repo, DOCUMENT_COLLECTION, episode.slug, episodeRecord(episode, siteAtUri, did), false);
+			await putRecord(session, DOCUMENT_COLLECTION, episode.slug, episodeRecord(episode, siteAtUri, did));
 		}
 		return;
 	}

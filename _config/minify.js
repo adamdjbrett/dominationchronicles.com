@@ -44,6 +44,8 @@ export function registerHtmlMinifier(eleventyConfig, shouldMinify) {
 }
 
 export function registerInlineCssShortcode(eleventyConfig) {
+	eleventyConfig.on("eleventy.beforeWatch", () => inlineCssCache.clear());
+
 	// Based on the Eleventy Quick Tip for inlining CSS to avoid extra requests.
 	eleventyConfig.addAsyncShortcode("inlineCSS", async function inlineCSS(relativePath) {
 		if (!relativePath) {

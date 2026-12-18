@@ -10,6 +10,7 @@
     "build:ci": "npx @11ty/eleventy",
     "build-nocolor": "cross-env NODE_DISABLE_COLORS=1 npx @11ty/eleventy",
     "prestart": "npm run citations",
+    "dev": "npm start --",
     "build-ghpages": "npx @11ty/eleventy --pathprefix=/11ty-sveltia-pico/",
     "start": "npx @11ty/eleventy --serve --quiet",
     "start-ghpages": "npx @11ty/eleventy --pathprefix=/11ty-sveltia-pico/ --serve --quiet",
@@ -38,7 +39,6 @@
   },
   "devDependencies": {
     "@11ty/eleventy": "4.0.0-alpha.8",
-    "@11ty/eleventy-img": "^6.0.4",
     "@11ty/eleventy-navigation": "^1.0.4",
     "@11ty/eleventy-plugin-rss": "^2.0.4",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.1",
@@ -48,13 +48,14 @@
     "markdown-it": "^14.1.0",
     "markdown-it-attrs": "^4.3.1",
     "prismjs": "^1.30.0",
-    "zod": "^3.25.67",
-    "zod-validation-error": "^3.5.2"
+    "zod": "^4.6.7",
+    "zod-validation-error": "^5.0.1"
   },
   "dependencies": {
     "@11ty/eleventy-fetch": "^5.1.0",
     "@11ty/font-awesome": "^1.0.1",
-    "@atproto/api": "0.20.21",
+    "@atproto/lex-password-session": "0.4.1",
+    "@awesome.me/buildawesome": "4.0.0-alpha.13",
     "@zachleat/heading-anchors": "^1.0.3",
     "eleventy-plugin-youtube-embed": "^1.13.0",
     "js-yaml": "^4.1.0",

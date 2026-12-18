@@ -1,6 +1,12 @@
 /* Larger podcast cards for homepage grid */
 .card.card-podcast {
     min-height: 420px;
+    font-weight: normal;
+}
+.card-podcast:focus-visible,
+.podcast-feed-item:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 3px;
 }
 .card-podcast .card-img-top {
     height: 260px;
@@ -71,12 +77,16 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     padding: 0.75rem 1.5rem;
 }
 
-.btn-primary:hover {
+.btn-primary:hover,
+.card-podcast:is(:hover, :focus-visible) .btn-primary {
     background-color: #ffae82;
     border-color: var(--color-accent-hover);
-    transform: translateY(-2px);
     color: #1a1a1a;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary:is(a, button):not(.stretched-link):hover {
+    transform: translateY(-2px);
 }
 
 .btn-outline-primary {
@@ -219,13 +229,12 @@ h1, h2, h3, h4, h5, h6, .navbar-brand {
     display: block;
     overflow: hidden;
     border-radius: 8px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
     line-height: 0;
 }
 
 .podcast-feed-item:hover {
-    transform: scale(1.03);
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
 }
 
 .podcast-feed-item img {
